@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<title>Солнечные панели для Дома 1</title>
+<meta name="description" content="Проект солнечной станции на склоне у дома: где стоят 12 панелей, сколько энергии они дадут, сколько стоят и через сколько лет окупятся.">
+<meta name="robots" content="noindex">
+<link rel="canonical" href="https://alexgogotov.github.io/paneli-doma-1/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ru_RU">
+<meta property="og:title" content="Солнечные панели для Дома 1">
+<meta property="og:description" content="Проект солнечной станции на склоне у дома: где стоят 12 панелей, сколько энергии они дадут, сколько стоят и через сколько лет окупятся.">
+<meta property="og:url" content="https://alexgogotov.github.io/paneli-doma-1/">
+<meta property="og:image" content="https://alexgogotov.github.io/paneli-doma-1/preview.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Три стола с солнечными панелями на зелёном склоне, выше три белых дома">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0b343d">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="icon" href="icon.png" sizes="48x48" type="image/png">
+<link rel="apple-touch-icon" href="icon-180.png">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<style>
+:root{color-scheme:light dark;
+--deep:#0b343d;--deep2:#12464f;--clay:#ff6a3d;
+--bg:light-dark(#fff,#0b343d);--ink:light-dark(#10303a,#fff);--soft:light-dark(#4d6a73,#b9d3d5);--line:light-dark(#d2dee0,#2a5f68);--mark:light-dark(#bb3f0c,#ff9a73);
+--own:light-dark(#f26a21,#f0723c);--sur:light-dark(#2b8fb0,#3fa9c4);--grey:light-dark(#9db0b6,#6d9299);
+--field:light-dark(#eef2e4,#14413f);--lawn:light-dark(#dfeac9,#1d4f45);--strip:light-dark(#c4dd9b,#2f6a50);--tree:light-dark(#4f8a3d,#4f9a63);--stone:light-dark(#a8927a,#a08d76);--house:light-dark(#fff,#eef4f4);--hink:#10303a;--pv:light-dark(#14284a,#071529);--pvl:light-dark(#a9bbd6,#7f97bb)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:16px;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 "Segoe UI",system-ui,-apple-system,Roboto,sans-serif;overflow-x:clip}
+h1,h2,h3{line-height:1.12;letter-spacing:-.012em;margin:0;text-wrap:balance}
+h1{font-size:clamp(31px,4.3vw,50px);line-height:1.05}
+h2{font-size:clamp(24px,2.9vw,35px);margin-bottom:.55em;max-width:26ch}
+h3{font-size:19px;margin:0 0 .6em}
+p{margin:0 0 1em;max-width:66ch}
+a{color:var(--mark);text-underline-offset:3px}
+a:focus-visible,summary:focus-visible,svg:focus-visible,g:focus-visible{outline:3px solid var(--clay);outline-offset:2px}
+img,svg{display:block;max-width:100%}
+figure{margin:0}
+figcaption{font-size:15px;color:var(--soft);margin-top:.6em;max-width:62ch}
+.band{padding:clamp(34px,5vw,72px) max(5vw,16px)}
+.in{max-width:1160px;margin-inline:auto}
+.band+.band:not(.dark){border-top:1px solid var(--line)}
+.dark{--bg:light-dark(#0b343d,#12464f);--ink:#fff;--soft:#b9d3d5;--line:light-dark(#2a5f68,#347280);--mark:#ff9a73;--own:#f0723c;--sur:#3fa9c4;--grey:#7fa0a6;background:var(--bg);color:var(--ink)}
+header{background:var(--deep);color:#fff}
+header .txt{padding:clamp(24px,3.6vw,52px) max(5vw,16px) clamp(20px,2.4vw,34px)}
+header .k{color:#b9d3d5;font-size:15px;margin:0 0 .7em}
+header .lead{font-size:clamp(17px,1.5vw,20px);margin:1em 0 0;color:#dcebec;max-width:46ch}
+.shot{position:relative;overflow:hidden}
+.shot img{width:100%;height:auto;aspect-ratio:16/9;object-fit:cover}
+.shot b{position:absolute;padding:3px 11px 4px;border-radius:99px;background:#0b343de6;color:#fff;font-size:14px;font-weight:600;white-space:nowrap}
+dl{margin:0}dd{margin:0}
+.key{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(12px,2.4vw,32px);margin-top:clamp(18px,2.4vw,30px)}
+.key div{border-top:2px solid var(--clay);padding-top:10px}
+.key dt{font-size:clamp(22px,2.9vw,34px);font-weight:700;letter-spacing:-.02em;line-height:1.1}
+.key dd{font-size:15px;line-height:1.35;color:#b9d3d5;margin-top:.35em}
+nav{border-bottom:1px solid var(--line);padding-inline:max(5vw,16px)}
+nav div{display:flex;gap:22px;overflow-x:auto;scrollbar-width:none;max-width:1160px;margin-inline:auto}
+nav a{flex:none;color:var(--ink);text-decoration:none;font-size:15px;line-height:48px}
+nav a:hover{color:var(--mark);text-decoration:underline}
+.three{display:grid;gap:clamp(18px,3vw,40px);grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));margin-bottom:26px}
+.three h3{margin-bottom:.3em}.three p{margin:0}
+.big{font-size:clamp(18px,1.7vw,21px);line-height:1.45;max-width:60ch;margin:0}
+.two{display:grid;gap:clamp(24px,4vw,56px);align-items:start}
+.spec{display:grid;grid-template-columns:minmax(0,1fr)}
+.spec div{display:grid;grid-template-columns:7.4em minmax(0,1fr);gap:14px;padding:10px 0;border-top:1px solid var(--line)}
+.spec div:last-child{border-bottom:1px solid var(--line)}
+.spec dt{font-weight:600}
+svg text{font:13px "Segoe UI",system-ui,-apple-system,Roboto,sans-serif;fill:var(--ink)}
+svg .s{fill:var(--soft)}
+svg .b{font-weight:600}
+.halo{paint-order:stroke;stroke:var(--h,var(--bg));stroke-width:4px;stroke-linejoin:round}
+.plot{position:relative}
+.tip{position:absolute;z-index:2;pointer-events:none;background:var(--ink);color:var(--bg);border-radius:8px;padding:8px 11px;font-size:14px;line-height:1.4;white-space:nowrap;transform:translate(-50%,-100%);visibility:hidden}
+.tip b{font-weight:700}
+.tip i{display:inline-block;width:12px;height:3px;border-radius:2px;margin-right:7px;vertical-align:middle}
+.leg{display:flex;flex-wrap:wrap;gap:6px 20px;font-size:15px;color:var(--soft);margin:0 0 12px;padding:0;list-style:none}
+.leg i{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:8px;vertical-align:-1px}
+.leg i.l{height:2.5px;width:18px;vertical-align:4px}
+.bars{display:grid;gap:14px}
+.bars div{display:grid;grid-template-columns:minmax(0,15.5em) minmax(0,1fr);gap:4px 16px;align-items:center;position:relative}
+.bars span{display:flex;align-items:center;gap:9px;height:24px}
+.bars u{height:16px;border-radius:0 4px 4px 0;background:var(--grey);flex:none}
+.bars .hit u{background:var(--own)}
+.bars .hit{font-weight:600}
+.bars em{font-style:normal;font-variant-numeric:tabular-nums;white-space:nowrap}
+.life .bars span{position:relative}.life .bars span::before{content:"";position:absolute;left:60.0%;top:-7px;bottom:-7px;border-left:1.5px dashed var(--soft)}.life .bars u,.life .bars em{position:relative}.life .bars em{background:var(--bg);padding-inline:2px}
+.life{position:relative;container:life/inline-size}
+.scroll{overflow-x:auto}.nw{white-space:nowrap}
+table{border-collapse:collapse;width:100%;font-size:16px}
+th,td{text-align:left;vertical-align:top;padding:9px 14px 9px 0;border-top:1px solid var(--line)}
+thead th{font-size:14px;font-weight:600;color:var(--soft);border:0}
+td.n,th.n{text-align:right;white-space:nowrap;padding-right:0;font-variant-numeric:tabular-nums}
+td.q{white-space:nowrap;font-variant-numeric:tabular-nums;color:var(--soft)}
+td small{display:block;font-size:14px;color:var(--soft);line-height:1.35}
+tr.g td{font-weight:600;padding-top:20px}
+tr.t td{font-weight:700;border-top:2px solid var(--ink)}
+.num td,.num th{padding-left:14px;text-align:right;white-space:nowrap;padding-right:0}.num td:first-child,.num th:first-child{text-align:left;padding-left:0}
+ul,ol{margin:0;padding:0;list-style:none}
+.list li{padding:12px 0;border-top:1px solid var(--line)}
+.list li:last-child{border-bottom:1px solid var(--line)}
+.list b{display:block}
+.steps{counter-reset:s}
+.steps li{counter-increment:s;position:relative;padding-left:44px}
+.steps li::before{content:counter(s);position:absolute;left:0;top:12px;width:28px;height:28px;border-radius:50%;background:light-dark(var(--deep),#1f6371);color:#fff;font-weight:600;font-size:15px;display:grid;place-items:center}
+details{border-top:1px solid var(--line)}
+details:last-of-type{border-bottom:1px solid var(--line)}
+summary{cursor:pointer;font-weight:600;padding:14px 0;min-height:44px}
+details>*:not(summary){margin-bottom:18px}
+.src li{margin:.45em 0;font-size:16px;overflow-wrap:anywhere}
+@media(min-width:700px){.two.plan{grid-template-columns:minmax(0,9fr) minmax(0,11fr)}}
+@media(min-width:860px){.two{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+@container life (max-width:470px){.bars div{grid-template-columns:minmax(0,1fr);gap:0}}
+@media(min-width:1000px){header .in2{display:grid;grid-template-columns:minmax(0,42fr) minmax(0,58fr);align-items:stretch;max-width:1720px;margin-inline:auto}header .txt{padding-right:clamp(24px,3vw,48px);align-self:center}.shot.hero{min-height:520px}.shot.hero img{position:absolute;inset:0;height:100%;aspect-ratio:auto;object-position:46% 60%}header .key{grid-template-columns:minmax(0,1fr);gap:14px}header .key div{display:grid;grid-template-columns:minmax(0,11.2em) minmax(0,1fr);gap:18px;align-items:center}header .key dt{font-size:clamp(26px,2.5vw,34px)}header .key div{grid-template-columns:minmax(0,1fr) minmax(0,1.15fr)}header .key dd{margin:0}}
+@media(max-width:560px){body{font-size:16px}.key dd{font-size:14px}.spec div{grid-template-columns:6.2em minmax(0,1fr)}.bars div{grid-template-columns:minmax(0,1fr);gap:0}table{font-size:15px}td.q{white-space:normal}.scroll td:first-child,.scroll th:first-child{position:sticky;left:0;background:var(--bg);padding-right:8px}.shot b{font-size:13px;padding:2px 9px 3px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+@media print{nav{display:none}.band{padding-block:20px}}
+</style>
+</head>
+<body>
+<header><div class="in2">
+<div class="txt">
+<p class="k">Проект солнечной станции · 29 декабря 2026</p>
+<h1>Панели на склоне окупятся примерно за 21 год</h1>
+<p class="lead">Панели служат 25–30 лет, поэтому станция выйдет в плюс, но небольшой. Это если в Доме 1 живут круглый год. Если только летом, деньги не вернутся.</p>
+<dl class="key">
+<div><dt>21 700 лари</dt><dd>цена под ключ с НДС, около 8 400&nbsp;$. Точность ±20&nbsp;%</dd></div>
+<div><dt>1 330 лари</dt><dd>экономия за год, около 510&nbsp;$</dd></div>
+<div><dt>6 830 кВт·ч</dt><dd>даст станция за год. Дому нужно 11 600</dd></div>
+</dl>
+</div>
+<div class="shot hero"><img src="pic/panels.jpg" width="1600" height="900" alt="Три стола с солнечными панелями на зелёном склоне, выше садовая стена и три белых дома"><b id="tag" style="left:63.5%;top:9%">Дом 1</b><b style="left:12px;bottom:12px;font-weight:400">3D-модель: дома ещё не построены</b></div>
+</div></header>
+
+<nav aria-label="Разделы"><div><a href="#why">Почему долго</a><a href="#place">Место</a><a href="#kit">Состав</a><a href="#sun">Солнце</a><a href="#save">Экономия</a><a href="#cost">Цена</a><a href="#pay">Окупаемость</a><a href="#better">Как выгоднее</a><a href="#steps">Порядок работ</a><a href="#how">Расчёт</a></div></nav>
+
+<main>
+<section class="band" id="why"><div class="in">
+<h2>Почему окупается так долго</h2>
+<div class="three">
+<div><h3>Излишки почти ничего не стоят</h3><p>Сеть продаёт энергию по 28 тетри (0,28 лари), а покупает по 6,6. В сеть уйдёт 44 % выработки.</p></div>
+<div><h3>Склон стоит денег</h3><p>Опоры, бетон и траншея – почти треть прямых расходов.</p></div>
+<div><h3>Мешает тень</h3><p>Дом, садовая стена и деревья вокруг отнимают около 10 % выработки.</p></div>
+</div>
+<p class="big">Те же 12 панелей на плоской крыше дома окупились бы за 9–11 лет: там нет ни тени, ни столбов, ни траншеи.</p>
+</div></section>
+
+<section class="band" id="place"><div class="in">
+<h2>Панели стоят внизу склона: там они не мешают виду</h2>
+<div class="two plan">
+<figure><div class="plot"><svg id="plan" role="img" aria-label="План: сверху Дом 1 и сад, внизу три стола с панелями, между ними 29 метров склона и кабель в земле"></svg></div><figcaption>План участка у Дома 1. Тонкие линии проведены через 1&nbsp;м высоты, тёмно-зелёным показаны деревья и кусты.</figcaption></figure>
+<div>
+<p>Дом 1 – южный из трёх, на картинке он крайний справа. Его полоса – 456 м² склона от садовой стены до нижней границы участка. На картинке она обведена оранжевым.</p>
+<p>Солнца внизу столько же, сколько в середине склона, зато опоры там короче. У самой садовой стены выработка была бы примерно на 15 % меньше: солнце дольше закрывают дом и стена.</p>
+<p>Дома ещё не построены, картинки сделаны из 3D-модели участка. Места деревьев вокруг взяты со спутниковой карты, их вид нарисован.</p>
+<figure style="margin:26px 0"><div class="plot"><svg id="sect" role="img" aria-label="Вид сбоку: взгляд с нижнего этажа на море проходит на 10 метров выше панелей"></svg></div><figcaption>Вид сбоку. Взгляд на море с нижнего этажа проходит примерно на 10 м выше панелей.</figcaption></figure>
+<figure><div class="shot"><img src="pic/view.jpg" width="1280" height="720" loading="lazy" alt="Вид с балкона: море на горизонте, внизу на склоне три небольших стола с панелями"></div><figcaption>Вид с балкона второго этажа Дома 1. Панели видны внизу, море они не закрывают.</figcaption></figure>
+</div>
+</div>
+</div></section>
+
+<section class="band" id="kit"><div class="in">
+<h2>Что входит в станцию</h2>
+<div class="two">
+<dl class="spec">
+<div><dt>Панели</dt><dd>12 штук по 625 Вт, вместе 7,5 кВт. Двусторонние, каждая 2,38 × 1,13 м</dd></div>
+<div><dt>Столы</dt><dd>Три стола по 4 панели. Наклон 30°, смотрят на юго-запад, до границы участка 2 м</dd></div>
+<div><dt>Опоры</dt><dd>12 бетонных столбиков диаметром 40 см и глубиной 1,2 м. Стальные стойки от 0,9 до 2,3 м</dd></div>
+<div><dt>Кабель</dt><dd>40 м в траншее глубиной 70 см, дальше сквозь садовую стену в дом</dd></div>
+<div><dt>Инвертор</dt><dd>6 кВт, три фазы. Висит в прачечной нижнего этажа рядом со щитом</dd></div>
+<div><dt>Под столами</dt><dd>Щебень на плотной ткани, чтобы трава не закрывала панели</dd></div>
+<div><dt>Батарея</dt><dd>Не ставим. Поэтому станция выключается, когда пропадает сеть</dd></div>
+</dl>
+<div>
+<figure><div class="shot"><img src="pic/side.jpg" width="1280" height="720" loading="lazy" alt="Столы с панелями сбоку: наклонная плоскость на стальных стойках с бетонными столбиками"></div><figcaption>Столы сбоку. Стойки разной длины выравнивают склон.</figcaption></figure>
+<p style="margin-top:20px"><b>Почему 12 панелей.</b> Девять окупаются дольше, 26 лет. С восемнадцатью срок чуть короче, 19 лет, но заплатить надо на 4 500 лари больше.</p>
+</div>
+</div>
+</div></section>
+
+<section class="band" id="sun"><div class="in">
+<h2>Зимой солнца мало, а дому нужно больше всего</h2>
+<div class="two">
+<figure><ul class="leg"><li><i style="background:var(--own)"></i>сразу в дом</li><li><i style="background:var(--sur)"></i>излишки в сеть</li><li><i class="l" style="background:var(--ink)"></i>нужно дому</li></ul><div class="plot"><svg id="months" role="group" aria-label="Энергия по месяцам, кВт·ч"></svg><div class="tip"></div></div><figcaption>Энергия по месяцам, кВт·ч. Точные числа – в таблице в конце страницы.</figcaption></figure>
+<div>
+<p>За год станция даст 6 833 кВт·ч. Дом сразу возьмёт 3 839, это 56 %. Остальное уйдёт в сеть.</p>
+<p>В январе дому нужно 1 624 кВт·ч: работают отопление и бойлер. Панели в январе дадут 314.</p>
+<p>Панели закроют примерно треть годового расхода дома. Расчёт сделан для семьи из четырёх человек. Газа в доме нет, греют и охлаждают кондиционеры, бойлер включается по таймеру в середине дня.</p>
+</div>
+</div>
+</div></section>
+
+<section class="band" id="save"><div class="in">
+<h2>За год дом сэкономит около 1 330 лари</h2>
+<div class="two">
+<div>
+<h3>Счёт за электричество, лари в год</h3>
+<div class="bars" style="margin-bottom:28px">
+<div style="grid-template-columns:7.5em minmax(0,1fr)">Без панелей<span><u style="width:74%"></u><em>3 273</em></span></div>
+<div class="hit" style="grid-template-columns:7.5em minmax(0,1fr)">С панелями<span><u style="width:43.9%"></u><em>1 944</em></span></div>
+</div>
+<table class="num"><thead><tr><th>Энергия</th><th>кВт·ч</th><th>тетри</th><th>лари в год</th></tr></thead><tbody>
+<tr><td>Сразу в дом</td><td>3 839</td><td>19,7–28,2</td><td>1 133</td></tr>
+<tr><td>Излишки в сеть</td><td>2 994</td><td>6,6</td><td>196</td></tr>
+<tr class="t"><td>Вместе</td><td>6 833</td><td></td><td>1 329</td></tr></tbody></table>
+</div>
+<div>
+<p>В Грузии цена зависит от расхода за месяц: до 101 кВт·ч – 19,7 тетри, до 301 – 23,7, выше – 28,2. Весь месяц считают по цене той ступени, до которой дошёл расход.</p>
+<p>Для станций, которые подключают с 1 января 2027 года, порядок новый: излишки покупают по 6,556 тетри. Прежний, более выгодный порядок остаётся только у тех, кто успел подключиться раньше.</p>
+<p>Если жить в доме только с июня по сентябрь, экономия упадёт до 870 лари в год: почти всё остальное время энергия уходит в сеть.</p>
+</div>
+</div>
+</div></section>
+
+<section class="band" id="cost"><div class="in">
+<h2>Станция стоит около 21 700 лари</h2>
+<p>Цены на декабрь 2026 года, с НДС. Под каждой строкой видно, откуда цена: из прайса, из расчёта или это допущение.</p>
+<table style="max-width:860px"><thead><tr><th>Что</th><th>Сколько</th><th class="n">Лари</th></tr></thead><tbody><tr class="g"><td>Оборудование</td><td></td><td class="n">9 208</td></tr><tr><td>Солнечные панели 625 Вт, двусторонние<small>прайс магазина</small></td><td class="q">12 шт. × 330</td><td class="n">3 960</td></tr><tr><td>Инвертор трёхфазный на 6 кВт, без батареи<small>прайс магазина</small></td><td class="q">1 шт.</td><td class="n">2 650</td></tr><tr><td>Щитки: отключение, защита от грозы и утечки<small>допущение</small></td><td class="q">1 компл.</td><td class="n">900</td></tr><tr><td>Солнечный кабель 6 мм²<small>прайс магазина</small></td><td class="q">190 м × 4,2</td><td class="n">798</td></tr><tr><td>Трубы для кабеля, разъёмы, сигнальная лента<small>допущение</small></td><td class="q">40 м × 10</td><td class="n">400</td></tr><tr><td>Заземление: стержни, полоса, медь<small>допущение</small></td><td class="q">1 компл.</td><td class="n">500</td></tr><tr class="g"><td>Опоры на склоне</td><td></td><td class="n">6 410</td></tr><tr><td>Стальной каркас с горячей оцинковкой<small>расчёт</small></td><td class="q">450 кг × 7,2</td><td class="n">3 240</td></tr><tr><td>Крепёж из нержавеющей стали<small>допущение</small></td><td class="q">12 панелей × 15</td><td class="n">180</td></tr><tr><td>Бетонные столбики в земле, 40 см × 1,2 м<small>расчёт</small></td><td class="q">12 шт. × 130</td><td class="n">1 560</td></tr><tr><td>Щебень на геотекстиле под столами, от травы<small>расчёт</small></td><td class="q">45 м² × 14</td><td class="n">630</td></tr><tr><td>Траншея до дома, 70 см, с засыпкой<small>расчёт</small></td><td class="q">40 м × 20</td><td class="n">800</td></tr><tr class="g"><td>Работа и бумаги</td><td></td><td class="n">4 100</td></tr><tr><td>Сборка каркасов, монтаж панелей, электрика<small>допущение</small></td><td class="q"></td><td class="n">2 000</td></tr><tr><td>Доставка из Тбилиси<small>допущение</small></td><td class="q"></td><td class="n">600</td></tr><tr><td>Расчёт опор, электрическая схема, документы<small>допущение</small></td><td class="q"></td><td class="n">1 000</td></tr><tr><td>Умный счётчик и подключение<small>допущение</small></td><td class="q"></td><td class="n">500</td></tr><tr class="g"><td>Запас 10 %</td><td></td><td class="n">1 970</td></tr><tr class="t"><td>Всего</td><td class="q">около 8 400 $</td><td class="n">21 688</td></tr></tbody></table>
+<p style="margin-top:22px">Точность ±20 %: от 17 400 до 26 000 лари. Точную цену дадут две-три фирмы после осмотра склона.</p>
+</div></section>
+
+<section class="band dark" id="pay"><div class="in">
+<h2>Деньги вернутся на 21-м году</h2>
+<div class="two">
+<figure><div class="plot"><svg id="money" role="img" tabindex="0" aria-label="Накопленный итог по годам: минус 21 688 лари в начале, ноль на 21-м году, плюс 7 173 лари через 30 лет"></svg><div class="tip"></div></div><figcaption>Накопленный итог по годам, тысячи лари. На <span class="nw">13-м</span> и <span class="nw">26-м</span> году меняют инвертор. Через 25 лет в плюсе 4 462 лари, через 30 лет 7 173.</figcaption></figure>
+<div class="life"><h3>Через сколько лет вернутся деньги</h3><div class="bars"><div>Те же панели на плоской крыше<span><u style="width:19.9%"></u><em>9–11</em></span></div><div>Свет дорожает на 5 % в год<span><u style="width:28.6%"></u><em>14</em></span></div><div>Свет дорожает на 3 % в год<span><u style="width:32.3%"></u><em>16</em></span></div><div>Станция дешевле на 20 %<span><u style="width:34.1%"></u><em>17</em></span></div><div class=hit>Как в проекте<span><u style="width:41.9%"></u><em>21</em></span></div><div>Деревья соседа выше на 3 м<span><u style="width:44.2%"></u><em>22</em></span></div><div>С батареей на 5 кВт·ч<span><u style="width:47.0%"></u><em>24</em></span></div><div>Станция дороже на 20 %<span><u style="width:54.7%"></u><em>27</em></span></div><div>Бойлер без таймера<span><u style="width:60.9%"></u><em>30</em></span></div><div>Живут только с июня по сентябрь<span><u style="width:77.6%"></u><em>39</em></span></div></div><p style="font-size:15px;color:var(--soft);margin:14px 0 0">Пунктир – 30 лет, срок службы панелей. Что правее, то не окупается.</p></div>
+</div>
+<p class="big" style="margin-top:34px">На плоской крыше станция стоила бы 12 000–13 900 лари и давала 7 170 кВт·ч в год. Поэтому срок там вдвое короче. Крышу надо сначала проверить на вес и ветер.</p>
+</div></section>
+
+<section class="band" id="better"><div class="in"><div class="two">
+<div><h2>Как выйти на лучший срок</h2><ul class="list">
+<li><b>Греть бойлер днём</b>Таймер с 11 до 16 часов уже учтён в расчёте. Без него экономия меньше на 270 лари в год.</li>
+<li><b>Проложить трубы вместе с садом</b>Тогда отдельная траншея не нужна, это до 800 лари.</li>
+<li><b>Не покупать батарею</b>На 5 кВт·ч она стоит около 8 170 лари, а приносит 240 лари в год. Это 34 года.</li>
+<li><b>Собрать два-три предложения</b>Разница в цене ±20 % сдвигает срок от 17 до 27 лет.</li>
+</ul></div>
+<div><h2>Что заложить, пока строится дом</h2><ul class="list">
+<li>Две трубы диаметром 50 мм от прачечной до низа сада, внутри шнур для протяжки</li>
+<li>Отрезок трубы сквозь садовую подпорную стену</li>
+<li>Место на стене прачечной под инвертор, 60 × 80 см, и свободные места в щите</li>
+<li>Заземление с отводом к инвертору</li>
+<li>Отдельная линия для бойлера с таймером</li>
+</ul><p style="margin-top:16px">Сейчас это недорого. Потом придётся вскрывать сад и сверлить стену. Для панелей на крыше нужны такие же трубы, только вверх.</p></div>
+</div></div></section>
+
+<section class="band" id="steps"><div class="in"><div class="two">
+<div><h2>Порядок работ и бумаги</h2><ol class="list steps">
+<li><b>Спросить сеть</b>Energo-Pro принимает ограниченное число малых станций. Сначала узнайте, есть ли место на вашей линии.</li>
+<li><b>Посчитать опоры</b>Инженер проверяет грунт, ветер, снег и уклон, затем рисует электрическую схему.</li>
+<li><b>Уведомить муниципалитет</b>Солнечная установка относится к первому классу построек. Нужны документы на землю и эскиз, разрешение на строительство не требуется. Срок – 5 рабочих дней.</li>
+<li><b>Подать заявку в Energo-Pro</b>Половину платы вносят сразу, остаток – в течение 5 дней после подключения.</li>
+<li><b>Смонтировать</b>Траншея и столбики, затем каркас, панели, инвертор и заземление.</li>
+<li><b>Принять</b>Energo-Pro проверяет станцию и ставит двусторонний счётчик. До этого отдавать энергию в сеть нельзя.</li>
+</ol></div>
+<div><h2>Что может изменить расчёт</h2><ul class="list">
+<li><b>Тарифы 2027 года</b>Нынешние действуют до 1 января 2027 года. Новых на 29&nbsp;декабря найти не удалось.</li>
+<li><b>Настоящий расход дома</b>Он зависит от того, кто и как в нём живёт. Чем меньше дом тратит днём, тем дольше срок.</li>
+<li><b>Тень зимой</b>В ясный день около 21 декабря посмотрите, освещено ли место с 12 до 16 часов.</li>
+<li><b>Деревья</b>Их места взяты со спутниковой карты 2017 года, на участке их никто не сверял. Без деревьев вокруг экономия была бы на 60 лари в год больше, а если они вырастут ещё на 3 м – на 60 меньше. Свои деревья внизу полосы надо убрать.</li>
+<li><b>Плата за подключение и налог</b>Точных сумм для частного дома найти не удалось. На счётчик и подключение заложено 500 лари, налог с проданной энергии не учтён.</li>
+</ul></div>
+</div></div></section>
+
+<section class="band" id="how"><div class="in">
+<h2>Как сделан расчёт</h2>
+<details open><summary>Солнце, дом и деньги</summary>
+<p><b>Солнце.</b> Взяты почасовые спутниковые данные за 2013–2024 годы. Тень посчитана по 3D-модели: склон, дома, стены и деревья вокруг. Места и высота деревьев взяты со спутниковой карты 2017 года, к высоте прибавлено около 3&nbsp;м на рост. Одного высокого дерева у южной границы в расчёте нет: ни на фото 2022 года, ни на снимке 2026 года его уже не видно. Ещё 14 % снято на нагрев, грязь и провода. Для открытого места рядом расчёт на 6 % осторожнее, чем Global Solar Atlas. Выработка по годам: от 6 024 до 7 377 кВт·ч.</p>
+<p><b>Дом.</b> 231 м², четыре человека. За год: техника и свет 3 505 кВт·ч, горячая вода 3 335, отопление 3 496, тёплые полы 491, охлаждение 768.</p>
+<p><b>Деньги.</b> Панели теряют 1 % в первый год и по 0,4 % потом. На уход – 100 лари в год. Инвертор меняют на <span class="nw">13-м</span> и <span class="nw">26-м</span> году за 2 650 лари. Цена света в основном расчёте не растёт. Курс – 2,5863 лари за доллар.</p>
+<p><b>Чего здесь нет.</b> Это расчёт до выезда на место. Он не заменяет проект инженера и не является финансовым советом.</p></details>
+<details><summary>Числа по месяцам и годам</summary>
+<div class="scroll"><table class="num"><thead><tr><th>Месяц</th><th>Дали панели</th><th>Сразу в дом</th><th>В сеть</th><th>Нужно дому</th><th>Счёт был</th><th>Счёт стал</th></tr></thead><tbody><tr><td>Январь</td><td>314</td><td>214</td><td>100</td><td>1 624</td><td>459</td><td>392</td></tr><tr><td>Февраль</td><td>402</td><td>238</td><td>164</td><td>1 370</td><td>387</td><td>308</td></tr><tr><td>Март</td><td>555</td><td>311</td><td>244</td><td>1 327</td><td>375</td><td>271</td></tr><tr><td>Апрель</td><td>741</td><td>348</td><td>393</td><td>890</td><td>251</td><td>127</td></tr><tr><td>Май</td><td>803</td><td>347</td><td>456</td><td>569</td><td>161</td><td>23</td></tr><tr><td>Июнь</td><td>767</td><td>442</td><td>325</td><td>681</td><td>192</td><td>35</td></tr><tr><td>Июль</td><td>702</td><td>441</td><td>261</td><td>735</td><td>207</td><td>59</td></tr><tr><td>Август</td><td>719</td><td>467</td><td>252</td><td>785</td><td>221</td><td>67</td></tr><tr><td>Сентябрь</td><td>635</td><td>376</td><td>259</td><td>661</td><td>186</td><td>54</td></tr><tr><td>Октябрь</td><td>518</td><td>245</td><td>273</td><td>562</td><td>159</td><td>66</td></tr><tr><td>Ноябрь</td><td>388</td><td>216</td><td>172</td><td>954</td><td>269</td><td>197</td></tr><tr><td>Декабрь</td><td>289</td><td>194</td><td>95</td><td>1 437</td><td>406</td><td>345</td></tr><tr class="t"><td>За год</td><td>6 833</td><td>3 839</td><td>2 994</td><td>11 595</td><td>3 273</td><td>1 944</td></tr></tbody></table></div>
+<p style="font-size:15px;color:var(--soft)">Энергия в кВт·ч, счёт в лари. В последнем столбце уже вычтена плата за излишки.</p>
+<div class="scroll"><table class="num"><thead><tr><th>Год</th><th>0</th><th>5</th><th>10</th><th>15</th><th>20</th><th>21</th><th>25</th><th>30</th></tr></thead><tbody><tr><td>Итог, лари</td><td>−21 688</td><td>−15 662</td><td>−9 769</td><td>−6 659</td><td>−1 032</td><td>77</td><td>4 462</td><td>7 173</td></tr></tbody></table></div></details>
+<details><summary>Источники</summary><ul class="src"><li>Тарифы для домов с 1 июля 2026 года: <a href="https://caucasusenergy.com/en/blog/electricity-tariffs-georgia">Caucasus Energy</a>, <a href="https://civil.ge/archives/728040">Civil Georgia</a></li><li>Весь месяц по цене одной ступени, статья 12: <a href="https://esco.ge/files/data/Legislation/Tariffs_geo.pdf">постановление о тарифах</a></li><li>Цена излишков 6,556 тетри и порядок с 2027 года: <a href="https://gnerc.org/ge/tariffs/tariff-el-energy/mimtsodeblis-mier-shesaskidi-charbi-eleqtroenergiis-fasi">регулятор GNERC</a>, <a href="https://inversol.ge/blog/net-billing-business-georgia/">Inversol</a>, <a href="https://ebrdgeff.com/georgia/en/english-georgia-updates-net-metering-rules-for-microgeneration/">EBRD GEFF</a></li><li>Уведомление вместо разрешения: <a href="https://matsne.gov.ge/ka/document/view/4578072">постановление № 255</a></li><li>Подключение, лимит сети, приёмка: <a href="https://caucasusenergy.com/en/blog/solar-panel-installation-georgia">Caucasus Energy: установка</a>, <a href="https://caucasusenergy.com/en/blog/net-metering-georgia-solar-500-kw">лимиты</a></li><li>Пример платы за умный счётчик, 400 лари: <a href="https://batumelebi.netgazeti.ge/news/550801/">Batumelebi</a></li><li>Панели и инвертор: <a href="https://inversol.ge/panels/">Inversol: панели</a>, <a href="https://inversol.ge/inverters/">инверторы</a></li><li>Станции на крыше под ключ, 450–700 $ за кВт: <a href="https://caucasusenergy.com/en/blog/solar-panel-prices-georgia">Caucasus Energy: цены</a>, <a href="https://stepenergy.ge/en/solar-panel-prices-how-much-do-solar-panels-cost-in-georgia/">Step Energy</a></li><li>Кабель: <a href="https://aio.lv/en/product--qoltec-53852--7121528">aio.lv</a></li><li>Сталь, бетон, щебень: <a href="https://cpp.procurement.gov.ge/tables/a2ff12e5-79e0-4f4e-a0a2-a23e27a7d68f">государственный сборник цен</a></li><li>Батареи: <a href="https://caucasusenergy.com/en/blog/solar-battery-storage-home-georgia">Caucasus Energy: батареи</a></li><li>Уход, срок службы панелей и инвертора: <a href="https://caucasusenergy.com/en/blog/solar-panel-maintenance-georgia">Caucasus Energy: уход</a></li><li>Солнце и погода по часам: <a href="https://open-meteo.com/en/docs/satellite-radiation-api">Open-Meteo</a>, <a href="https://globalsolaratlas.info/">Global Solar Atlas</a></li><li>Деревья: карта высоты крон CHMv2, Meta и World Resources Institute, CC BY 4.0, с изменениями: <a href="https://registry.opendata.aws/dataforgood-fb-forestsv2/">открытые данные AWS</a></li></ul></details>
+<details><summary>Данные и модели, из которых сделаны расчёт и картинки</summary><ul class="src"><li>Дороги, дома, берег: © участники <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>, лицензия ODbL.</li><li>Рельеф: produced using Copernicus WorldDEM-30 © DLR e.V. 2010–2014 and © Airbus Defence and Space GmbH 2014–2018 provided under COPERNICUS by the European Union and ESA; all rights reserved. Организации, отвечающие за программу Copernicus по закону или по поручению, не несут ответственности за любое использование Copernicus WorldDEM-30. The original data used for this product have been supplied by <a href="https://earth.jaxa.jp/en/data/policy/">JAXA’s ALOS World 3D (AW3D30)</a>. NASADEM (NASA); <a href="https://zenodo.org/records/18887460">GEDTM30 v1.2</a>, Ho и Hengl, OpenGeoHub, CC BY 4.0, с изменениями.</li><li>Проверка рельефа: ICESat-2 ATL08, NASA, через <a href="https://openaltimetry.earthdatacloud.nasa.gov">OpenAltimetry</a>.</li><li>Деревья: <a href="https://registry.opendata.aws/dataforgood-fb-forestsv2/">карта высоты крон CHMv2</a>, Meta и World Resources Institute, 2026, CC BY 4.0, снимки © 2016 Vantor, с изменениями.</li><li>Цвет земли: изменённые данные Copernicus Sentinel, 2026.</li><li>Солнце по часам: EUMETSAT CM SAF SARAH-3, погода: Copernicus ERA5, то и другое через <a href="https://open-meteo.com/">Open-Meteo</a>, <a href="https://creativecommons.org/licenses/by/4.0/deed.ru">CC BY 4.0</a>.</li><li>Мебель, светильники, ковры, картины, зеркала и посуда: <a href="https://amazon-berkeley-objects.s3.amazonaws.com/index.html">Amazon Berkeley Objects</a>. Данные, изображения и 3D-модели – Amazon.com, лицензия <a href="https://creativecommons.org/licenses/by/4.0/deed.ru">CC BY 4.0</a>. Модели упрощены.</li></ul></details>
+</div></section>
+</main>
+
+<script>
+{
+const D = {"plot":[[-39.9,-1.5],[-40.18,-3.14],[-10.24,-3.15],[7.22,-3.32],[22.68,-2.98],[9.49,19.84],[3.66,29.37],[4.0,39.78],[-12.06,39.46],[-16.45,38.93],[-25.41,36.92],[-30.16,32.67],[-36.61,18.86],[-37.68,13.57],[-39.9,-1.5]],"low":[[-10.24,-3.15],[-40.18,-3.14],[-39.9,-1.5],[-38.04,11.14],[-13.41,11.14],[-13.41,8.14],[-5.5,8.14],[-5.5,-3.2],[-10.24,-3.15]],"contours":[[33.0,[[[-46.0,-1.61],[-45.5,-2.08],[-41.44,-7.0],[-40.74,-8.0]]]],[34.0,[[[-46.0,3.09],[-45.75,2.89],[-43.52,0.0],[-38.25,-6.33],[-37.36,-7.5],[-37.1,-8.0]]]],[35.0,[[[-46.0,7.21],[-45.5,6.68],[-42.03,2.0],[-36.04,-5.25],[-34.62,-7.25],[-34.23,-8.0]]]],[36.0,[[[-46.0,11.0],[-45.5,10.46],[-42.78,6.5],[-39.98,2.75],[-34.03,-4.5],[-32.43,-6.75],[-31.73,-8.0]]]],[37.0,[[[-46.0,15.04],[-45.5,14.48],[-42.5,10.01],[-40.0,6.55],[-38.0,4.01],[-34.0,-0.78],[-32.25,-3.08],[-30.53,-5.75],[-29.37,-8.0]]]],[38.0,[[[-46.0,19.36],[-45.5,18.8],[-42.0,13.53],[-39.0,9.32],[-37.0,6.79],[-32.75,1.72],[-31.0,-0.61],[-29.93,-2.25],[-28.93,-4.0],[-27.69,-6.5],[-27.1,-8.0]]]],[39.0,[[[-45.51,23.75],[-45.0,22.81],[-42.0,18.19],[-38.25,12.74],[-35.57,9.25],[-31.0,3.82],[-28.78,0.75],[-27.31,-1.75],[-25.82,-4.75],[-25.17,-6.25],[-24.6,-8.0]]]],[40.0,[[[-41.12,23.75],[-40.88,23.25],[-38.75,20.0],[-35.09,14.75],[-32.97,12.0],[-27.75,5.66],[-26.63,2.75],[-25.74,1.0],[-24.57,-0.75],[-23.04,-2.5],[-22.71,-3.0],[-21.75,-5.52],[-21.1,-8.0]]]],[41.0,[[[-37.06,23.75],[-36.61,23.0],[-35.05,21.0],[-31.3,15.5],[-26.36,9.0],[-26.07,8.25],[-25.84,6.25],[-25.59,5.0],[-24.77,2.75],[-23.93,1.25],[-22.75,-0.28],[-21.75,-1.18],[-20.03,-2.25],[-19.56,-2.75],[-19.29,-3.25],[-19.01,-4.25],[-18.54,-6.25],[-18.26,-8.0]]]],[42.0,[[[-34.02,23.75],[-33.75,23.25],[-24.71,11.0],[-24.47,10.5],[-24.37,10.0],[-24.3,7.5],[-24.11,6.0],[-23.78,4.75],[-23.28,3.5],[-22.25,1.75],[-21.0,0.3],[-19.7,-0.75],[-17.87,-1.75],[-17.38,-2.25],[-16.69,-4.5],[-15.99,-8.0]]]],[43.0,[[[-31.12,23.75],[-30.81,23.25],[-28.41,20.5],[-26.75,18.43],[-24.5,15.21],[-23.0,12.8],[-22.78,12.25],[-22.68,11.5],[-22.65,8.0],[-22.54,6.75],[-22.27,5.5],[-21.79,4.25],[-20.75,2.53],[-19.5,1.19],[-18.25,0.27],[-16.15,-0.75],[-15.58,-1.25],[-14.98,-2.75],[-14.34,-4.75],[-13.55,-8.0]]]],[44.0,[[[-28.21,23.75],[-24.57,19.0],[-22.67,16.0],[-21.09,13.25],[-21.0,12.5],[-20.93,7.25],[-20.59,5.75],[-20.05,4.5],[-19.0,3.03],[-17.75,1.93],[-16.25,1.12],[-14.06,0.5],[-13.5,0.0],[-13.29,-0.5],[-12.9,-2.0],[-12.16,-3.25],[-11.73,-4.25],[-10.51,-8.0]]]],[45.0,[[[-25.48,23.75],[-23.66,21.75],[-22.9,19.75],[-22.25,18.68],[-21.5,17.86],[-19.85,16.5],[-19.56,16.0],[-19.34,14.5],[-19.28,7.5],[-19.0,6.25],[-18.5,5.15],[-18.0,4.43],[-17.35,3.75],[-16.71,3.25],[-15.82,2.75],[-14.5,2.34],[-12.0,2.19],[-11.58,2.0],[-11.43,1.5],[-11.4,-0.75],[-11.19,-1.5],[-10.5,-2.2],[-9.09,-3.0],[-8.55,-3.5],[-7.31,-6.5],[-6.8,-8.0]]]],[46.0,[[[-21.81,23.75],[-21.72,21.5],[-21.51,20.75],[-21.13,20.0],[-20.53,19.25],[-20.0,18.81],[-19.25,18.39],[-18.19,18.0],[-17.86,17.75],[-17.73,17.5],[-17.66,16.75],[-17.64,8.0],[-17.48,7.0],[-17.06,6.0],[-16.5,5.25],[-16.0,4.8],[-14.75,4.13],[-13.75,3.92],[-10.5,3.87],[-10.0,3.75],[-9.78,3.25],[-9.74,-0.5],[-9.52,-1.25],[-9.0,-1.73],[-8.52,-2.0],[-7.5,-2.43],[-6.42,-2.75],[-5.5,-3.55],[-4.21,-4.0],[-3.62,-5.25],[-2.57,-8.0]]]],[47.0,[[[-20.14,23.75],[-20.06,21.75],[-19.9,21.25],[-19.5,20.61],[-19.0,20.16],[-18.5,19.9],[-16.41,19.5],[-16.14,19.25],[-16.04,19.0],[-15.98,8.25],[-15.8,7.25],[-15.36,6.5],[-14.75,5.97],[-13.75,5.61],[-8.5,5.48],[-8.22,5.25],[-8.11,4.75],[-8.07,-0.5],[-7.94,-1.0],[-7.75,-1.25],[-7.25,-1.61],[-6.25,-2.04],[-6.0,-2.26],[-5.68,-3.0],[-5.25,-3.31],[-3.75,-3.41],[-3.0,-3.57],[2.0,-3.73],[3.09,-4.0],[3.54,-4.25],[3.95,-5.0],[4.75,-8.0]]]],[48.0,[[[-18.48,23.75],[-18.43,22.25],[-18.25,21.83],[-18.0,21.58],[-17.25,21.35],[-15.0,21.29],[-14.5,21.04],[-14.38,20.75],[-14.33,8.75],[-14.29,8.25],[-14.13,7.75],[-13.75,7.39],[-13.0,7.23],[-8.25,7.23],[-7.0,7.5],[-6.75,7.49],[-6.52,7.25],[-6.44,6.5],[-6.41,-0.5],[-6.26,-1.0],[-5.84,-1.75],[-5.57,-2.75],[-5.39,-3.0],[-5.0,-3.16],[-3.75,-3.18],[-3.0,-3.33],[2.0,-3.39],[3.5,-3.62],[6.11,-3.75],[7.76,-4.0],[8.06,-4.25],[8.58,-5.25],[9.7,-8.0]],[[0.5,0.32],[0.32,0.5],[0.27,0.75],[0.33,2.5],[0.5,4.23],[0.75,4.61],[1.25,4.24],[3.25,2.32],[4.25,1.25],[4.56,0.75],[3.2,0.5],[0.5,0.32]]]],[49.0,[[[-17.67,23.75],[-17.56,22.5],[-17.25,22.21],[-14.0,22.13],[-13.69,22.0],[-13.56,21.75],[-13.48,19.0],[-13.59,17.0],[-13.52,10.5],[-13.49,8.75],[-13.37,8.25],[-13.0,8.05],[-12.75,8.03],[-10.0,7.95],[-6.5,8.02],[-6.0,7.88],[-5.75,7.64],[-5.68,7.25],[-5.6,-0.25],[-5.48,-2.0],[-5.25,-2.83],[-4.75,-2.99],[-3.75,-2.99],[-3.0,-3.11],[2.0,-3.19],[3.75,-3.44],[9.25,-3.66],[10.25,-3.75],[10.75,-3.89],[11.1,-4.0],[11.43,-4.5],[12.22,-6.25],[12.84,-8.0]],[[0.25,0.1],[0.1,0.25],[-0.01,0.75],[0.1,6.75],[0.25,7.49],[0.75,7.62],[1.68,7.5],[2.44,7.25],[3.75,6.16],[6.34,3.5],[8.13,1.25],[8.37,0.75],[7.93,0.5],[5.5,0.19],[3.5,0.23],[0.75,0.02],[0.25,0.1]],[[-7.5,14.14],[-7.75,14.29],[-7.89,14.75],[-7.82,17.5],[-7.6,19.25],[-7.5,19.54],[-7.25,19.58],[-4.69,15.0],[-4.64,14.75],[-5.0,14.5],[-7.5,14.14]]]],[50.0,[[[-17.16,23.75],[-17.11,23.0],[-17.0,22.73],[-13.75,22.62],[-13.25,22.32],[-13.08,22.0],[-13.0,8.75],[-12.75,8.53],[-8.5,8.44],[-6.5,8.29],[-5.75,8.11],[-5.31,7.75],[-5.18,7.25],[-5.08,-2.0],[-5.0,-2.54],[-4.75,-2.64],[-3.75,-2.65],[-3.0,-2.78],[0.0,-2.8],[4.0,-3.3],[12.0,-3.43],[13.75,-3.54]],[[0.25,-0.28],[-0.2,0.0],[-0.33,0.25],[-0.39,0.75],[-0.4,7.0],[-0.29,7.5],[0.0,7.76],[0.75,7.92],[3.0,7.85],[4.75,7.73],[5.87,7.5],[6.25,7.25],[6.75,6.7],[9.5,3.43],[9.75,2.66],[9.87,1.0],[9.78,0.5],[9.5,0.3],[5.25,-0.03],[3.25,0.03],[0.25,-0.28]],[[-8.0,13.95],[-8.2,14.25],[-8.31,15.0],[-8.26,19.25],[-8.03,21.5],[-7.92,21.75],[-7.75,21.88],[-7.25,21.97],[-6.09,21.75],[-5.57,21.5],[-3.25,17.8],[-2.44,16.75],[-1.0,15.25],[-0.8,15.0],[-0.81,14.75],[-2.01,14.5],[-6.0,14.03],[-7.25,13.8],[-7.75,13.81],[-8.0,13.95]]]],[51.0,[[[-10.47,23.75],[-10.4,22.75],[-10.11,22.5],[-9.75,22.4],[-8.5,22.19],[-7.25,22.29],[-3.25,21.94],[-2.42,21.75],[-1.82,21.25],[1.25,17.1],[1.5,16.7],[1.75,15.89],[1.87,15.0],[1.86,14.75],[1.71,14.5],[-4.0,14.01],[-5.47,13.75],[-6.17,13.5],[-6.3,13.25],[-6.32,12.75],[-6.32,9.25],[-6.19,8.75],[-5.17,8.25],[-3.5,8.04],[-0.5,7.89],[0.75,8.11],[5.25,8.02],[8.68,7.75],[9.5,7.45],[9.75,6.5],[10.09,2.5],[10.13,1.0],[9.92,0.25],[9.5,0.05],[5.25,-0.21],[3.25,-0.21],[1.97,-0.5],[1.64,-0.75],[1.59,-1.0],[1.6,-2.25],[1.7,-2.5],[3.15,-3.0],[6.25,-3.23],[10.5,-3.26],[12.0,-3.11],[13.75,-3.08]]]]],"crowns":[[[13.75,-4.88],[13.25,-4.62],[12.25,-4.88],[10.25,-4.62],[8.0,-5.12],[7.75,-4.88],[5.0,-4.88],[4.5,-4.62],[3.0,-5.88],[2.25,-5.12],[1.62,-5.75],[2.38,-6.5],[1.62,-7.25],[2.38,-8.0]],[[-46.0,-0.38],[-45.75,-0.12],[-45.25,-0.62],[-44.5,-0.12],[-44.0,-0.38],[-42.88,-1.5],[-43.62,-2.25],[-43.0,-2.88],[-42.25,-2.12],[-41.75,-2.62],[-41.38,-2.25],[-41.62,-1.5],[-41.12,-0.5],[-41.62,0.0],[-41.12,0.5],[-41.38,1.5],[-40.88,2.0],[-40.62,3.0],[-40.88,5.0],[-40.12,6.25],[-40.38,6.75],[-39.88,8.75],[-40.12,10.0],[-39.38,11.0],[-39.62,12.0],[-39.12,13.0],[-39.62,13.5],[-38.88,14.75],[-38.88,16.0],[-38.62,16.25],[-38.88,17.0],[-38.38,17.5],[-38.38,18.5],[-37.38,20.5],[-37.62,21.25],[-36.62,22.25],[-35.88,23.5],[-36.12,23.75]],[[-46.0,19.88],[-45.25,20.38],[-43.88,19.0],[-44.62,18.25],[-43.38,17.0],[-43.88,16.25],[-43.12,15.5],[-43.88,14.75],[-43.38,14.25],[-43.88,13.25],[-43.38,12.5],[-45.38,10.5],[-44.62,9.75],[-46.0,8.38]],[[11.38,23.75],[12.5,22.62],[13.25,23.38],[13.75,22.88]],[[-24.75,-5.38],[-24.5,-5.38],[-23.88,-4.75],[-24.75,-4.62],[-25.12,-5.0],[-24.75,-5.38]]],"plants":[["bush",0.4,-2.02,0.4],["bush",1.16,-2.02,0.4],["bush",1.92,-2.02,0.4],["bush",-4.9,7.2,0.8],["bush",-5.0,5.9,0.6],["bush",-4.95,1.0,0.6],["bush",-4.9,-0.29,0.7],["bush",-7.3,11.77,0.7],["bush",-6.57,11.52,0.6],["bush",-5.83,11.77,0.6],["bush",-5.09,11.53,0.6],["bush",-4.35,11.77,0.6],["bush",-3.61,11.53,0.7],["bush",-2.87,11.77,0.6],["bush",-2.13,11.52,0.7],["bush",-1.38,11.77,0.6],["bush",-7.31,10.37,0.9],["bush",-6.16,9.88,0.9],["bush",-5.01,10.38,0.9],["bush",-3.86,9.87,0.9],["bush",-2.71,10.37,0.8],["bush",-1.56,9.88,0.8],["bush",-12.81,21.32,0.7],["bush",-12.91,20.02,0.6],["bush",-12.86,15.13,0.6],["bush",-12.81,13.83,0.8],["citrus",-21.66,17.87,2.3],["citrus",-17.13,10.67,2.7],["citrus",-13.13,4.09,2.4],["citrus",-16.85,15.3,2.8],["bush",-39.01,-1.63,1.2],["bush",-38.8,-0.21,1.1],["bush",-38.58,1.23,1.3],["bush",-38.37,2.66,1.2],["bush",-38.17,4.09,1.0],["bush",-37.96,5.53,1.1],["bush",-37.74,6.96,1.2],["bush",-37.53,8.39,1.2],["bush",-37.33,9.82,0.8],["bush",-37.12,11.25,1.0],["bush",-36.9,12.68,1.0],["bush",-36.65,14.11,0.8],["bush",-36.36,15.53,1.3],["bush",-36.08,16.94,1.1],["bush",-35.79,18.36,1.3],["bush",-35.23,19.68,0.9],["bush",-34.62,21.0,1.0],["bush",-34.0,22.31,0.9],["bush",-33.4,23.62,0.8],["bush",-7.89,-2.28,1.1],["bush",-9.34,-2.26,1.0],["bush",-10.79,-2.25,1.1],["bush",-12.23,-2.25,0.9],["bush",-13.68,-2.25,0.9],["bush",-15.12,-2.25,0.8],["bush",-16.57,-2.25,1.2],["bush",-18.02,-2.25,0.9],["bush",-19.47,-2.24,1.1],["bush",-20.91,-2.25,0.9],["bush",-22.36,-2.25,1.3],["bush",-23.81,-2.25,0.9],["bush",-25.26,-2.24,1.3],["bush",-26.7,-2.24,1.0],["bush",-28.15,-2.24,1.0],["bush",-29.6,-2.24,0.8],["bush",-31.05,-2.24,0.9],["bush",-32.49,-2.24,1.3],["bush",-33.94,-2.24,0.8],["bush",-35.39,-2.24,0.8],["bush",-36.82,-2.24,1.3],["bush",-38.27,-2.24,1.0],["bush",-4.71,23.62,0.6]],"wall":[[[[7.22,-3.38],[-5.57,-3.26],[-5.57,8.06],[-13.48,8.08],[-13.48,22.19],[-17.63,22.2],[-17.62,36.93],[-17.25,36.92],[-17.25,22.57],[-7.9,22.56],[-7.91,22.19],[-13.1,22.19],[-13.1,8.45],[0.01,8.44],[0.0,8.07],[-5.19,8.06],[-5.19,-2.89],[7.22,-3.0],[10.79,-2.93],[10.81,-3.3],[7.22,-3.38]]]],"house1":[[-0.0,0.0],[10.17,0.0],[10.17,8.14],[-0.0,8.14],[-0.0,0.0]],"house2":[[-7.91,14.12],[2.26,14.12],[2.26,22.26],[-7.91,22.26],[-7.91,14.12]],"tables":[{"P":[[-33.7,-1.03],[-29.1,-1.03],[-29.1,1.03],[-33.7,1.03]],"posts":[[-32.73,-0.62,37.432,1.845],[-32.73,0.62,37.735,2.257],[-30.07,-0.62,38.308,0.97],[-30.07,0.62,38.575,1.418]],"x":[-33.7,-29.1],"h":[39.14,40.331]},{"P":[[-33.7,2.77],[-29.1,2.77],[-29.1,4.83],[-33.7,4.83]],"posts":[[-32.73,3.18,38.36,1.67],[-32.73,4.42,38.656,2.089],[-30.07,3.18,39.121,0.91],[-30.07,4.42,39.351,1.394]],"x":[-33.7,-29.1],"h":[39.892,41.083]},{"P":[[-33.7,6.57],[-29.1,6.57],[-29.1,8.63],[-33.7,8.63]],"posts":[[-32.73,6.98,39.234,1.377],[-32.73,8.22,39.462,1.864],[-30.07,6.98,39.759,0.852],[-30.07,8.22,39.949,1.377]],"x":[-33.7,-29.1],"h":[40.473,41.664]}],"cable":[[-28.6,7.6],[-28.6,1.3],[0,1.3],[8.8,1.3]],"area":456,"north":-133.63000000000002,"profile":[[-42.5,35.34],[-42.0,35.53],[-41.5,35.73],[-41.0,35.92],[-40.5,36.1],[-40.0,36.28],[-39.5,36.46],[-39.0,36.64],[-38.5,36.79],[-38.0,36.95],[-37.5,37.1],[-37.0,37.25],[-36.5,37.4],[-36.0,37.55],[-35.5,37.7],[-35.0,37.85],[-34.5,37.99],[-34.0,38.14],[-33.5,38.29],[-33.0,38.43],[-32.5,38.58],[-32.0,38.72],[-31.5,38.86],[-31.0,39.0],[-30.5,39.13],[-30.0,39.25],[-29.5,39.37],[-29.0,39.48],[-28.5,39.58],[-28.0,39.68],[-27.5,39.79],[-27.0,40.0],[-26.5,40.27],[-26.0,40.56],[-25.5,40.84],[-25.0,41.12],[-24.5,41.4],[-24.0,41.68],[-23.5,41.96],[-23.0,42.23],[-22.5,42.5],[-22.0,42.77],[-21.5,43.04],[-21.0,43.3],[-20.5,43.56],[-20.0,43.81],[-19.5,44.06],[-19.0,44.3],[-18.5,44.53],[-18.0,44.76],[-17.5,44.97],[-17.0,45.17],[-16.5,45.35],[-16.0,45.51],[-15.5,45.66],[-15.0,45.77],[-14.5,45.86],[-14.0,45.92],[-13.5,45.94],[-13.0,45.95],[-12.5,45.95],[-12.0,45.95],[-11.5,45.95],[-11.0,45.95],[-10.5,45.95],[-10.0,45.96],[-9.5,46.15],[-9.0,46.45],[-8.5,46.75],[-8.0,47.05],[-7.5,47.35],[-7.0,47.65],[-6.5,47.95],[-6.0,48.25],[-5.6,48.5],[-5.35,50.25],[0,50.25],[0,50.15],[10.17,50.15],[10.17,53.3],[15.5,53.3]],"side":[[-1.78,50.15],[-1.78,50.58],[-0.02,50.61],[-0.03,53.29],[-1.76,53.3],[-1.76,53.7],[-0.02,53.73],[-0.03,56.49],[-1.76,56.5],[-1.76,56.9],[-1.63,56.93],[-1.63,59.47],[-1.76,59.5],[-1.76,59.93],[4.17,59.93],[4.19,62.08],[3.64,62.1],[3.64,62.17],[11.59,62.17],[11.59,62.1],[10.17,62.07],[10.18,59.94],[11.7,59.93],[11.7,56.5],[11.3,56.47],[11.3,53.3],[10.17,53.28],[10.17,50.58],[10.22,50.55],[10.22,50.25],[0.03,50.25],[0.0,50.15],[-1.78,50.15]],"own":[214,238,311,348,347,442,441,467,376,245,216,194],"pv":[314,402,555,741,803,767,702,719,635,518,388,289],"load":[1624,1370,1327,890,569,681,735,785,661,562,954,1437],"years":[-21688,-20472,-19262,-18057,-16857,-15662,-14473,-13289,-12111,-10937,-9769,-8607,-7449,-8947,-7801,-6659,-5523,-4393,-3267,-2147,-1032,77,1181,2280,3374,4462,2895,3972,5045,6111,7173],"pay":20.93};
+const NS = 'http://www.w3.org/2000/svg', $ = s => document.querySelector(s), nf = v => Math.round(v).toLocaleString('ru-RU').replace(/\s/g, '\u00a0').replace('-', '\u2212');
+const add = (p, t, a = {}, s) => { const e = document.createElementNS(NS, t); for (const k in a) e.setAttribute(k, a[k]); if (s != null) e.textContent = s; p.append(e); return e; };
+const start = (s, h) => { s.replaceChildren(); s.setAttribute('width', s.clientWidth); s.setAttribute('height', h); s.setAttribute('viewBox', `0 0 ${s.clientWidth} ${h}`); };
+const css = (o) => Object.entries(o).map(([k, v]) => k + ':' + v).join(';');
+
+/* plan: up = to the road, left = to house 2, as in the first picture */
+function plan(s) {
+  const W = s.clientWidth, A = 18, B = -8.6, T = 12.3, U = -43.6, k = W / (A - B), H = (T - U) * k; start(s, H);
+  const X = y => (A - y) * k, Y = x => (T - x) * k, P = (q, z = 'Z') => 'M' + q.map(p => X(p[1]).toFixed(1) + ' ' + Y(p[0]).toFixed(1)).join('L') + z;
+  const id = add(add(s, 'defs'), 'clipPath', { id: 'cp' }); add(id, 'rect', { width: W, height: H, rx: 10 }); const g = add(s, 'g', { 'clip-path': 'url(#cp)' });
+  add(g, 'rect', { width: W, height: H, style: 'fill:var(--field)' }); add(g, 'path', { d: P(D.plot), style: 'fill:var(--lawn)' }); add(g, 'path', { d: P(D.low), style: 'fill:var(--strip)' });
+  for (const [, q] of D.contours) for (const l of q) add(g, 'path', { d: P(l, ''), style: 'fill:none;stroke:var(--ink);stroke-opacity:.17;stroke-width:1' });
+  add(g, 'path', { d: P(D.plot), style: 'fill:none;stroke:var(--ink);stroke-opacity:.55;stroke-width:1.5' });
+  for (const c of D.crowns) add(g, 'path', { d: P(c), style: 'fill:var(--tree);fill-opacity:.5' });
+  for (const [t, x, y, h] of D.plants) add(g, 'circle', { cx: X(y), cy: Y(x), r: (t === 'citrus' ? 1.15 : .55) * k, style: `fill:var(--tree);fill-opacity:${t === 'citrus' ? .85 : .6}` });
+  for (const w of D.wall) add(g, 'path', { d: w.map(q => P(q)).join(''), style: 'fill:var(--stone);fill-rule:evenodd;stroke:var(--stone);stroke-width:1.5' });
+  for (const h of [D.house1, D.house2]) add(g, 'path', { d: P(h), style: 'fill:var(--house);stroke:var(--hink);stroke-width:1.5' });
+  const c = D.cable; add(g, 'path', { d: P(c.slice(0, -1), ''), style: 'fill:none;stroke:var(--own);stroke-width:3;stroke-linejoin:round' }); add(g, 'path', { d: P(c.slice(-2), ''), style: 'fill:none;stroke:var(--own);stroke-width:2.5;stroke-dasharray:4 4' });
+  const [ix, iy] = c.at(-1); add(g, 'rect', { x: X(iy) - 6, y: Y(ix) - 6, width: 12, height: 12, rx: 2, style: 'fill:var(--own);stroke:#fff;stroke-width:1.5' });
+  for (const t of D.tables) { const q = t.P; add(g, 'path', { d: P(q), style: 'fill:var(--pv);stroke:var(--pvl);stroke-width:1.2' }); for (let i = 1; i < 4; i++) { const m = (a, b) => [a[0] + (b[0] - a[0]) * i / 4, a[1] + (b[1] - a[1]) * i / 4]; add(g, 'path', { d: P([m(q[0], q[1]), m(q[3], q[2])], ''), style: 'stroke:var(--pvl);stroke-width:1' }); } }
+  const L = (x, y, t, a = 'middle', k2 = 'halo', h = '--strip', f) => add(g, 'text', { x: X(y), y: Y(x) + 5, 'text-anchor': a, class: k2, style: css({ '--h': `var(${h})`, ...(f ? { fill: f } : {}) }) }, t);
+  L(3.6, 4.2, 'Дом 1', 'middle', 'b', '--house', 'var(--hink)'); L(-2.9, Math.min(A - 25 / k, 16.1), 'Дом 2', 'middle', 'b', '--house', 'var(--hink)');
+  L(ix, iy + 12 / k, 'инвертор', 'end', '', '--house', 'var(--hink)');
+  L(-2.6, 4.4, 'сад', 'middle', 'halo', '--lawn'); L(-7.2, 4.2, 'садовая стена'); L(-17.6, 5.2, 'полоса Дома 1'); L(-19.3, 5.2, D.area + ' м²', 'middle', 'halo s');
+  L(-23.4, 2.2, 'кабель 40 м', 'end'); L(-35.3, 4.7, 'три стола по 4 панели');
+  const dy = -5, a0 = Y(0), a1 = Y(-29.1), dx = X(dy); add(g, 'path', { d: `M${dx} ${a0}V${a1}M${dx - 5} ${a0}h10M${dx - 5} ${a1}h10`, style: 'fill:none;stroke:var(--ink);stroke-width:1.2' }); add(g, 'text', { x: dx + 6, y: (a0 + a1) / 2 + 5, class: 'halo b', style: '--h:var(--field)' }, '29 м');
+  add(g, 'text', { x: W - 12, y: 22, 'text-anchor': 'end', class: 'halo', style: '--h:var(--field)' }, 'к дороге ↑'); add(g, 'text', { x: W / 2, y: H - 12, 'text-anchor': 'middle', class: 'halo', style: '--h:var(--field)' }, '↓ к морю');
+  const m = 5 * k; add(g, 'path', { d: `M14 ${H - 32}v6h${m}v-6`, style: 'fill:none;stroke:var(--ink);stroke-width:1.5' }); add(g, 'text', { x: 14, y: H - 38, class: 'halo', style: '--h:var(--field)' }, '5 м');
+  const n = (D.north) * Math.PI / 180, r = 19, nx = W - 34, ny = H - 38, ux = Math.sin(n), uy = -Math.cos(n); add(g, 'path', { d: `M${nx - ux * r} ${ny - uy * r}L${nx + ux * r} ${ny + uy * r}`, style: 'stroke:var(--ink);stroke-width:2' }); add(g, 'path', { d: `M${nx + ux * (r + 5)} ${ny + uy * (r + 5)}L${nx + ux * 8 - uy * 6} ${ny + uy * 8 + ux * 6}L${nx + ux * 8 + uy * 6} ${ny + uy * 8 - ux * 6}Z`, style: 'fill:var(--ink)' }); add(g, 'text', { x: nx + ux * (r + 14), y: ny + uy * (r + 14) + 5, 'text-anchor': 'middle', class: 'halo b', style: '--h:var(--field)' }, 'С');
+}
+
+/* side view from the south-west: the sea on the left, the road on the right */
+function sect(s) {
+  const W = s.clientWidth, x0 = -42, x1 = 15, z0 = 34.6, z1 = 64.2, k = W / (x1 - x0), H = (z1 - z0) * k; start(s, H); const X = x => (x - x0) * k, Y = z => (z1 - z) * k, P = (q, z = 'Z') => 'M' + q.map(p => X(p[0]).toFixed(1) + ' ' + Y(p[1]).toFixed(1)).join('L') + z;
+  add(s, 'path', { d: P([[x0, z0], ...D.profile, [x1, z0]]), style: 'fill:var(--strip)' }); add(s, 'path', { d: P(D.profile, ''), style: 'fill:none;stroke:var(--tree);stroke-width:2' });
+  add(s, 'path', { d: P(D.side), style: 'fill:var(--house);stroke:var(--hink);stroke-width:1.2;stroke-linejoin:round' }); for (const z of [53.5, 56.7]) add(s, 'path', { d: P([[0, z], [z > 54 ? 11.4 : 10.2, z]], ''), style: 'stroke:var(--hink);stroke-opacity:.35' });
+  add(s, 'path', { d: P([[-5.85, 47.6], [-5.35, 47.6], [-5.35, 50.6], [-5.85, 50.6]]), style: 'fill:var(--stone)' });
+  const t = D.tables[1], a = t.x[0], b = t.x[1], [lo, hi] = t.h; for (const [px, , g, h] of t.posts) add(s, 'path', { d: P([[px, g - .3], [px, g + h]], ''), style: 'stroke:var(--grey);stroke-width:2' }); add(s, 'path', { d: P([[a, lo], [b, lo], [b, hi], [a, hi]]), style: 'fill:var(--pv);stroke:var(--pvl);stroke-width:1' }); for (let i = 1; i < 4; i++) { const x = a + (b - a) * i / 4; add(s, 'path', { d: P([[x, lo], [x, hi]], ''), style: 'stroke:var(--pvl);stroke-width:1' }); }
+  const e = 52, m = (a + b) / 2; add(s, 'path', { d: P([[-1, e], [x0 + 9 / k, e - .15]], ''), style: 'stroke:var(--own);stroke-width:2;stroke-dasharray:6 4' }); add(s, 'path', { d: `M${2} ${Y(e - .15)}l11 -5v10z`, style: 'fill:var(--own)' }); add(s, 'path', { d: P([[-1, 50.4], [-1, 51.75]], ''), style: 'stroke:var(--ink);stroke-width:2.5;stroke-linecap:round' }); add(s, 'circle', { cx: X(-1), cy: Y(52), r: Math.max(2.6, .17 * k), style: 'fill:var(--ink)' });
+  add(s, 'path', { d: P([[m, hi + .5], [m, e - .5]], ''), style: 'stroke:var(--ink);stroke-width:1.2' }); for (const [z, d] of [[hi + .3, 1], [e - .3, -1]]) add(s, 'path', { d: `M${X(m)} ${Y(z)}l-4 ${-7 * d}h8z`, style: 'fill:var(--ink)' });
+  const L = (x, z, t, c = '', q = 'middle', f) => add(s, 'text', { x: X(x), y: Y(z), 'text-anchor': q, class: c, ...(f ? { style: 'fill:' + f } : {}) }, t);
+  L(m + 1, 46, '10 м', 'b halo', 'start'); L(a - 6 / k, hi - .9, W < 430 ? '' : 'панели', '', 'end'); L(x0 + 6 / k + .2, e + 7 / k + .1, 'взгляд на море', 'halo', 'start'); L(5.3, 57.4, 'Дом 1', 'b', 'middle', 'var(--hink)'); if (W > 430) L(-6.6, 49.3, 'садовая стена', 'halo', 'end');
+}
+
+const tipFor = (s, x, y, rows, head) => { const t = s.parentNode.querySelector('.tip'), W = s.clientWidth; t.replaceChildren(); const h = document.createElement('div'); h.textContent = head; t.append(h); for (const [c, v, n] of rows) { const r = document.createElement('div'); if (c) { const i = document.createElement('i'); i.style.background = c; r.append(i); } const b = document.createElement('b'); b.textContent = v; r.append(b, ' ' + n); t.append(r); } t.style.visibility = 'visible'; const w = t.offsetWidth / 2 + 4; t.style.left = Math.max(w, Math.min(W - w, x)) + 'px'; t.style.top = Math.max(t.offsetHeight, y - 8) + 'px'; };
+const tipOff = s => s.parentNode.querySelector('.tip').style.visibility = 'hidden';
+const MN = ['январь', 'февраль', 'март', 'апрель', 'май', 'июнь', 'июль', 'август', 'сентябрь', 'октябрь', 'ноябрь', 'декабрь'];
+
+function months(s) {
+  const W = s.clientWidth, H = Math.max(260, Math.min(360, W * .62)), l = 44, b = 26, top = 14, w = (W - l) / 12, max = 1750, Y = v => top + (H - b - top) * (1 - v / max), bw = Math.min(24, w * .62); start(s, H);
+  for (const v of [0, 500, 1000, 1500]) { add(s, 'path', { d: `M${l} ${Y(v)}H${W}`, style: `stroke:var(--line);stroke-width:1` }); add(s, 'text', { x: l - 8, y: Y(v) + 5, 'text-anchor': 'end', class: 's' }, nf(v)); }
+  D.own.forEach((o, i) => { const u = D.pv[i] - o, x = l + w * i + (w - bw) / 2, g = add(s, 'g', { tabindex: 0, role: 'img', 'aria-label': `${MN[i]}: в дом ${nf(o)}, в сеть ${nf(u)}, нужно дому ${nf(D.load[i])} кВт·ч` }), y1 = Y(o), y2 = Y(D.pv[i]);
+    add(g, 'rect', { x: l + w * i, y: top, width: w, height: H - top, style: 'fill:transparent' }); add(g, 'rect', { x, y: y1, width: bw, height: Y(0) - y1, style: 'fill:var(--own)' });
+    if (y1 - y2 > 5) add(g, 'path', { d: `M${x} ${y1 - 2}V${y2 + 4}q0 -4 4 -4h${bw - 8}q4 0 4 4V${y1 - 2}z`, style: 'fill:var(--sur)' });
+    add(g, 'path', { d: `M${x - 3} ${Y(D.load[i])}h${bw + 6}`, style: 'stroke:var(--ink);stroke-width:2.5' }); add(g, 'text', { x: x + bw / 2, y: H - 7, 'text-anchor': 'middle', class: 's' }, W > 430 ? MN[i].slice(0, 3).replace('мая', 'май') : MN[i][0].toUpperCase());
+    const on = () => tipFor(s, x + bw / 2, Math.min(Y(D.load[i]), y2), [['var(--own)', nf(o), 'в дом'], ['var(--sur)', nf(u), 'в сеть'], ['', nf(D.load[i]), 'нужно дому']], MN[i]); g.addEventListener('pointerenter', on); g.addEventListener('focus', on); g.addEventListener('pointerleave', () => tipOff(s)); g.addEventListener('blur', () => tipOff(s)); });
+}
+
+function money(s) {
+  const W = s.clientWidth, H = Math.max(270, Math.min(380, W * .66)), l = 40, r = 14, b = 28, top = 20, X = y => l + (W - l - r) * y / 30, lo = -24000, hi = 10000, Y = v => top + (H - b - top) * (hi - v) / (hi - lo); start(s, H);
+  for (const v of [-20000, -10000, 0, 10000]) { add(s, 'path', { d: `M${l} ${Y(v)}H${W - r}`, style: v ? 'stroke:var(--line);stroke-width:1' : 'stroke:var(--soft);stroke-width:1.5' }); add(s, 'text', { x: l - 8, y: Y(v) + 5, 'text-anchor': 'end', class: 's' }, (v > 0 ? '+' : '') + nf(v / 1000)); }
+  for (const y of [0, 5, 10, 15, 20, 25, 30]) add(s, 'text', { x: X(y), y: H - 7, 'text-anchor': y === 30 ? 'end' : 'middle', class: 's' }, y === 30 && W > 400 ? '30 лет' : y);
+  add(s, 'path', { d: 'M' + D.years.map((v, i) => X(i).toFixed(1) + ' ' + Y(v).toFixed(1)).join('L'), style: 'fill:none;stroke:var(--own);stroke-width:2.5;stroke-linejoin:round;stroke-linecap:round' });
+  const c = X(D.pay); add(s, 'circle', { cx: c, cy: Y(0), r: 6, style: 'fill:var(--own);stroke:var(--bg);stroke-width:2' }); add(s, 'text', { x: c - 6, y: Y(0) - 14, 'text-anchor': 'end', class: 'b halo' }, `ноль на ${Math.ceil(D.pay)}-м году`);
+  add(s, 'text', { x: X(0) + 12, y: Y(D.years[0]) + 5, class: 'halo' }, `${nf(D.years[0])} лари в начале`);
+  const q = add(s, 'g', { style: 'visibility:hidden' }), ln = add(q, 'path', { style: 'stroke:var(--soft);stroke-width:1' }), dt = add(q, 'circle', { r: 5, style: 'fill:var(--ink);stroke:var(--bg);stroke-width:2' }); let at = Math.ceil(D.pay);
+  const show = i => { at = Math.max(0, Math.min(30, i)); const x = X(at), y = Y(D.years[at]); ln.setAttribute('d', `M${x} ${top}V${H - b}`); dt.setAttribute('cx', x); dt.setAttribute('cy', y); q.style.visibility = 'visible'; tipFor(s, x, y - 6, [['', nf(D.years[at]), 'лари']], at ? `после ${at}-го года` : 'в начале'); }, off = () => { q.style.visibility = 'hidden'; tipOff(s); };
+  s.onpointermove = e => show(Math.round((e.clientX - s.getBoundingClientRect().left - l) / (W - l - r) * 30)); s.onpointerleave = off; s.onfocus = () => show(at); s.onblur = off; s.onkeydown = e => { const d = { ArrowLeft: -1, ArrowRight: 1 }[e.key]; if (d) { e.preventDefault(); show(at + d); } };
+}
+/* the name of the house stays on the house when the picture is cropped */
+const tag = () => { const i = $('.hero img'), W = i.clientWidth, H = i.clientHeight, w = Math.max(W, H * 16 / 9), h = Math.max(H, W * 9 / 16), t = $('#tag'); t.style.left = .635 * w - (w - W) * .46 + 'px'; t.style.top = .09 * h - (h - H) * .6 + 'px'; };
+const all = new Map([[$('#plan'), plan], [$('#sect'), sect], [$('#months'), months], [$('#money'), money]]), seen = new Map();
+const ro = new ResizeObserver(es => { for (const e of es) { const s = e.target, w = s.clientWidth; if (w && seen.get(s) !== w) { seen.set(s, w); all.get(s)(s); } } });
+for (const s of all.keys()) { s.style.width = '100%'; ro.observe(s); }
+const rt = new ResizeObserver(tag); rt.observe($('.hero'));
+}
+</script>
+</body>
+</html>
